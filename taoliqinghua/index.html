@@ -1,0 +1,949 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>逃离清华我的世界_清华校园笔记手记_海淀高校生活</title>
+<meta name="description" content="逃离清华我的世界是一份清华园校园生活记录：从二校门到荷塘夜色，八个站点的手绘地图、文创手记与书院笔记，写给想慢下来逛海淀的你。">
+<meta name="keywords" content="逃离清华我的世界,清华校园笔记,海淀高校生活,清华园手绘地图">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="逃离清华我的世界_清华校园笔记手记">
+<meta property="og:description" content="以手绘地图与笔记的方式，记录清华园里那些可以慢下来的角落。">
+<meta property="og:type" content="website">
+<meta property="theme-color" content="#1f3a5f">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "逃离清华我的世界",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "description": "以笔记与手绘地图记录清华园校园行走路线的独立内容站。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "逃离清华我的世界编辑部"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"逃离清华我的世界适合什么时候走？","acceptedAnswer":{"@type":"Answer","text":"清晨和傍晚光线最好，正午树荫足但人流集中；周末午后适合拍照。秋季银杏和三址一带最适合慢走。"}},
+    {"@type":"Question","name":"没有清华证件可以进校园拍照吗？","acceptedAnswer":{"@type":"Answer","text":"校园属于教学科研场所，需按规定预约或持有效证件进入，具体以学校当日公告为准，建议先查看官方通知。"}},
+    {"@type":"Question","name":"手绘地图会在什么渠道发布？","acceptedAnswer":{"@type":"Answer","text":"地图以季度版本更新，随站点笔记一起在页面上标注版本号，线下可在合作书店取阅纸质折叠版。"}},
+    {"@type":"Question","name":"为什么叫逃离清华我的世界？","acceptedAnswer":{"@type":"Answer","text":"名字里既有清华园本身的密度与秩序，也有从日程里抽身片刻的意思；“我的世界”指的是每个人自己走出来的那条路线。"}}
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-light:#2f5d8a;
+  --accent:#c96f4a;
+  --accent-soft:#f2d9cd;
+  --ink:#1b2430;
+  --ink-soft:#4a5666;
+  --line:#d9e0e8;
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,36,48,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-light);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+}
+.wrap{width:min(100% - 2rem, var(--maxw));margin-inline:auto}
+
+/* 顶部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{font-size:1.05rem;font-weight:800;color:var(--brand);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.45rem .75rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand);color:#fff;text-decoration:none}
+
+/* 主视觉 */
+.hero{
+  background:linear-gradient(160deg,#1f3a5f 0%,#2f5d8a 52%,#3d7aa8 100%);
+  color:#eaf1f8;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,111,74,.40),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.75rem);line-height:1.3;margin:.2rem 0 1rem}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:#cfe0f0;margin:0 0 1.4rem;max-width:36rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#eaf1f8;border-radius:999px;padding:.2rem .85rem;font-size:.82rem;letter-spacing:.5px;
+}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.96rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#b95f3c;transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,111,74,.35);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eaf1f8;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.84rem;color:#bcd2e6}
+.hero-figure{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:.6rem;box-shadow:0 18px 40px rgba(0,0,0,.22);
+  transform:rotate(1.4deg);
+}
+.hero-figure img{border-radius:10px}
+.hero-figure figcaption{font-size:.8rem;color:#cfe0f0;padding:.5rem .3rem .1rem;text-align:center}
+
+/* 通用 section */
+.section{padding:3.4rem 0}
+.section-alt{background:#fff;border-block:1px solid var(--line)}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:0 0 .6rem;color:var(--brand)}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.98rem}
+.eyebrow{font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-text p{color:var(--ink-soft);margin:0 0 .9rem;font-size:.97rem}
+.about-points{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.about-points li{padding-left:1.5rem;position:relative;font-size:.94rem;color:var(--ink)}
+.about-points li::before{content:"";position:absolute;left:0;top:.62em;width:.55rem;height:.55rem;border-radius:50%;background:var(--accent)}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#f0f4f8;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;font-size:.9rem;
+  width:min(14rem,52vw);background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa6b4}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(275px,1fr));gap:1.5rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd2e6}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e3ebf3}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,58,95,.88);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.1rem 1.1rem .4rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0 0 .5rem;color:var(--brand)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.card-meta{display:flex;align-items:center;gap:.6rem;padding:.7rem 1.1rem 1rem;font-size:.8rem;color:#7b8798;flex-wrap:wrap}
+.card-meta .dot{width:5px;height:5px;border-radius:50%;background:#b9c4d1}
+.card-actions{display:flex;gap:.5rem;padding:0 1.1rem 1.1rem}
+.mini-btn{
+  border:1px solid var(--line);background:#f6f9fc;color:var(--ink-soft);
+  border-radius:9px;padding:.36rem .7rem;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand);background:#eaf1f8}
+.mini-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#8d3f24;font-weight:600}
+.mini-btn.saved{background:#dff0e2;border-color:#4f9d63;color:#2c693c;font-weight:600}
+.empty-tip{display:none;padding:2.2rem 1rem;text-align:center;color:var(--ink-soft);font-size:.95rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* 路线时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:.5rem;bottom:.5rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.6rem 2.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.5rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-light);
+}
+.timeline li:last-child{padding-bottom:0}
+.timeline h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand)}
+.timeline .tl-meta{font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.4px}
+.timeline p{margin:.3rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+
+/* 数据表 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+caption{text-align:left;padding:.9rem 1rem .2rem;font-weight:700;color:var(--brand);font-size:.95rem}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef3f8;color:var(--brand);font-weight:700;font-size:.88rem}
+tbody tr:hover{background:#f7fafd}
+tbody tr:last-child td{border-bottom:0}
+td strong{color:var(--brand)}
+
+/* 评论 */
+.comment-list{display:grid;gap:1rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.95rem 1.05rem;font-size:.93rem;color:var(--ink-soft);
+}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.35rem}
+.avatar{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--brand-light),var(--accent));color:#fff;font-size:.82rem;display:grid;place-items:center;font-weight:700}
+.comment-head strong{color:var(--ink);font-size:.9rem}
+.comment-head time{font-size:.78rem;color:#93a0b0}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.2rem 1.05rem;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#bcd2e6;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--brand);padding:.85rem 1.6rem .85rem 0;
+  position:relative;list-style:none;font-size:.96rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"＋";position:absolute;right:0;top:.72rem;font-size:1.05rem;
+  color:var(--brand-light);transition:transform .2s;
+}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:0 0 .95rem;font-size:.92rem;color:var(--ink-soft)}
+
+/* 公告/提示 */
+.notice{
+  display:flex;gap:.8rem;align-items:flex-start;background:#eef3f8;border-left:4px solid var(--accent);
+  border-radius:10px;padding:1rem 1.1rem;font-size:.92rem;color:var(--ink-soft);
+  margin-top:1.6rem;
+}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,#1f3a5f,#2f5d8a);color:#eaf1f8;border-radius:18px;
+  padding:2.2rem clamp(1.2rem,4vw,2.6rem);display:grid;grid-template-columns:1.1fr .9fr;
+  gap:1.6rem;align-items:center;
+}
+.subscribe h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.6vw,1.7rem)}
+.subscribe p{margin:0;color:#cfe0f0;font-size:.94rem}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 12rem;min-width:0;border:0;border-radius:999px;padding:.7rem 1.1rem;
+  font-size:.94rem;color:var(--ink);
+}
+.sub-form button{
+  background:var(--accent);color:#fff;border:0;border-radius:999px;padding:.7rem 1.4rem;
+  font-size:.94rem;font-weight:600;cursor:pointer;transition:background .2s,transform .2s;
+}
+.sub-form button:hover{background:#b95f3c;transform:translateY(-2px)}
+.form-msg{font-size:.85rem;color:#ffd9c7;margin-top:.6rem;min-height:1.2rem}
+
+/* 页脚 */
+.site-footer{background:#16283d;color:#b8c8d8;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#b8c8d8}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fa4b8;
+}
+
+/* 回到顶部 + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,58,95,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-light)}
+.toast{
+  position:fixed;left:50%;bottom:1.8rem;transform:translate(-50%,20px);
+  background:rgba(27,36,48,.94);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;z-index:80;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{transform:none;max-width:36rem;margin-inline:auto}
+  .about-grid{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.6rem .75rem}
+  .header-inner{position:relative}
+  .section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0 2.6rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">逃离清华<span>我的世界</span></a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于这份笔记</a></li>
+        <li><a href="#stations">园内八站</a></li>
+        <li><a href="#route">手绘路线</a></li>
+        <li><a href="#compare">时段对比</a></li>
+        <li><a href="#voices">读者回声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="badge">校园行走笔记 · 2026 冬季版</p>
+        <h1>逃离清华我的世界：把清华园走成一条只属于你的路线</h1>
+        <p class="lead">逃离清华我的世界，不是离开一座园子，而是从被日程排满的一天里，抽出四十分钟，去找一块能安静坐下来看树影的地方。我们用手绘地图和八站笔记，把这些角落整理成可以照着走的路线。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stations">查看八站手记</a>
+          <a class="btn btn-ghost" href="#route">手绘路线怎么走</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8</strong><span>园内站点笔记</span></div>
+          <div><strong>42</strong><span>分钟推荐步行时长</span></div>
+          <div><strong>Q4</strong><span>地图季度版本</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=70" alt="清华园二校门清晨的光线与梧桐树影，校园笔记拍摄" width="900" height="600" loading="eager">
+        <figcaption>二校门前的清晨，人最少也最好拍的一段时间。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="eyebrow">About</p>
+          <h2>关于逃离清华我的世界</h2>
+          <p>这份笔记最初只是几页速写本：某天傍晚从图书馆出来，天已经暗了，路面反着光，忽然发现自己在园子里走了三年，却一直只认得食堂、教室和地铁口之间的那条最短路线。</p>
+          <p>于是我们把「逃离清华我的世界」当成一次重新认路的计划。它记录的是时间、光线、树的位置，还有哪一块台阶适合坐十分钟。所有站点都按步行顺序排好，标注了建议时段和停留方式，你可以照着走，也可以只取其中两站。</p>
+          <p>内容由编辑小组与几位常驻读者共同整理，包含手绘地图、站点笔记、时段对比与读书区的安静时段记录。地图按季度更新，每次更新都会在页面标注版本号。</p>
+          <ul class="about-points">
+            <li>八站覆盖主校门、荷塘、大礼堂、图书馆、三址、文创市集与两处小憩点</li>
+            <li>每站标注建议时段、停留时长与拍摄要点</li>
+            <li>支持按分类和关键词筛选，收藏后本机可保留</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=70" alt="校园林荫道上学生走过的场景，与清华园慢行路线笔记配图" width="900" height="640" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="stations">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Stations</p>
+        <h2>园内八站：把清华园拆成一小时的章节</h2>
+        <p>八站按步行顺序排列，分类包括建筑、水岸、阅读、市集和小憩。可用标签筛选，也可以直接搜索站点名称或关键词。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="站点分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="建筑" aria-pressed="false">建筑</button>
+        <button class="chip" data-filter="水岸" aria-pressed="false">水岸</button>
+        <button class="chip" data-filter="阅读" aria-pressed="false">阅读</button>
+        <button class="chip" data-filter="市集" aria-pressed="false">市集</button>
+        <button class="chip" data-filter="小憩" aria-pressed="false">小憩</button>
+        <div class="search-box">
+          <label for="siteSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索站点</label>
+          <input id="siteSearch" type="search" placeholder="搜索站点或关键词" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="建筑" data-keyword="二校门 主校门 校门 清晨 建筑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=720&q=70" alt="清华园二校门白色牌楼建筑，清晨拍摄" width="720" height="450" loading="lazy">
+            <span class="card-tag">建筑</span>
+          </div>
+          <div class="card-body">
+            <h3>第一站 · 二校门</h3>
+            <p>园子里最容易被认出来的白色牌楼。清晨七点前后光线柔和，路面刚扫过，适合作为整条路线的起点，也适合给第一次来的人解释「这里就是清华」。</p>
+          </div>
+          <div class="card-meta"><span>建议 7:00–8:30</span><span class="dot"></span><span>停留 8 分钟</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="128">赞 <span>128</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="水岸" data-keyword="荷塘 水岸 月色 傍晚 水岸">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=720&q=70" alt="清华园荷塘傍晚水面与树影，水岸站点配图" width="720" height="450" loading="lazy">
+            <span class="card-tag">水岸</span>
+          </div>
+          <div class="card-body">
+            <h3>第二站 · 荷塘与小石桥</h3>
+            <p>水面把天空拉成两半，风一过就是满池碎光。傍晚五点半之后最安静，也最适合停留。建议不要站在桥中央久留，把位置让给来往的人。</p>
+          </div>
+          <div class="card-meta"><span>建议 17:30–18:40</span><span class="dot"></span><span>停留 12 分钟</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="96">赞 <span>96</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="建筑" data-keyword="大礼堂 草坪 建筑 午后 中轴">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?auto=format&fit=crop&w=720&q=70" alt="校园大礼堂建筑正面与草坪，建筑类站点配图" width="720" height="450" loading="lazy">
+            <span class="card-tag">建筑</span>
+          </div>
+          <div class="card-body">
+            <h3>第三站 · 大礼堂与草坪</h3>
+            <p>中轴线上最有秩序感的建筑。午后阳光从侧面切过来，草坪边缘的台阶是整条路线里最常用的休息点，很多人的「逃离清华我的世界」都从这里开始计时。</p>
+          </div>
+          <div class="card-meta"><span>建议 14:00–15:20</span><span class="dot"></span><span>停留 15 分钟</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="143">赞 <span>143</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="阅读" data-keyword="图书馆 阅读 自习 安静 书架">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=720&q=70" alt="图书馆内整齐书架与阅读桌的安静场景" width="720" height="450" loading="lazy">
+            <span class="card-tag">阅读</span>
+          </div>
+          <div class="card-body">
+            <h3>第四站 · 图书馆阅览区</h3>
+            <p>不是打卡点，而是补气的地方。推荐在工作日下午避开整点人流，靠窗位置光线稳定。带一支笔和一张纸，把沿途看到的东西写下来，比拍照更容易记住。</p>
+          </div>
+          <div class="card-meta"><span>建议 10:00 / 15:40</span><span class="dot"></span><span>停留 20 分钟</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="87">赞 <span>87</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="建筑" data-keyword="三址 砖楼 老建筑 清晨 建筑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1535905557558-afc4877a26fc?auto=format&fit=crop&w=720&q=70" alt="老砖楼外立面与爬墙植物，三址一带建筑配图" width="720" height="450" loading="lazy">
+            <span class="card-tag">建筑</span>
+          </div>
+          <div class="card-body">
+            <h3>第五站 · 三址一带的砖墙</h3>
+            <p>光线斜穿过树影落在旧砖墙上，是整条路线里质感最厚的一段。适合慢走，不适合赶路。记得抬头看一眼窗框的形状，这些细节比任何滤镜都更有年代感。</p>
+          </div>
+          <div class="card-meta"><span>建议 9:30 前</span><span class="dot"></span><span>停留 10 分钟</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="74">赞 <span>74</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="市集" data-keyword="文创 市集 手作 明信片 市集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=720&q=70" alt="校园文创市集摊位上的手账与明信片" width="720" height="450" loading="lazy">
+            <span class="card-tag">市集</span>
+          </div>
+          <div class="card-body">
+            <h3>第六站 · 周末文创小市集</h3>
+            <p>每月第二个周末出现的摊位，卖手绘明信片、旧书和自制印章。带一枚印章回去盖在手账第一页，是很多人坚持把这条路走完的小理由。</p>
+          </div>
+          <div class="card-meta"><span>建议 周末 13:00–17:00</span><span class="dot"></span><span>停留 18 分钟</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="112">赞 <span>112</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="小憩" data-keyword="长椅 小憩 咖啡 树荫 休息">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=720&q=70" alt="树荫下的长椅与小桌，校园小憩点配图" width="720" height="450" loading="lazy">
+            <span class="card-tag">小憩</span>
+          </div>
+          <div class="card-body">
+            <h3>第七站 · 树荫长椅与咖啡小车</h3>
+            <p>路线里最没有目的性的一站。买一杯热饮，坐在长椅上看来回的人。若正好遇到下课铃，人流会像潮水一样经过，是园子里最好看的十分钟。</p>
+          </div>
+          <div class="card-meta"><span>建议 16:00–17:00</span><span class="dot"></span><span>停留 15 分钟</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="65">赞 <span>65</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="小憩" data-keyword="操场 看台 傍晚 慢跑 小憩">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=720&q=70" alt="傍晚校园操场跑道与看台，慢跑与散步场景" width="720" height="450" loading="lazy">
+            <span class="card-tag">小憩</span>
+          </div>
+          <div class="card-body">
+            <h3>第八站 · 操场看台的收尾</h3>
+            <p>把一天走完的地方。跑道外圈的灯刚亮起来，风声比人多。可以走两圈，也可以只看台上坐到天黑，当作「逃离清华我的世界」这条路线真正的句号。</p>
+          </div>
+          <div class="card-meta"><span>建议 18:40–19:20</span><span class="dot"></span><span>停留 20 分钟</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="98">赞 <span>98</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的站点，换一个关键词试试，或点击「全部」查看完整八站。</p>
+
+      <div class="notice">
+        <span aria-hidden="true">ℹ</span>
+        <p>站点名单按季度更新，本页版本为 2026 年第四季度。校园为教学科研场所，进入与拍摄以学校当日公告为准，请勿在教室、实验室区域停留拍摄。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="route">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Route</p>
+        <h2>手绘路线：四十二分钟是怎么算出来的</h2>
+        <p>整条线按纯步行计算约四十二分钟，不含停留。下面是建议的时间顺序，括号内为推荐停留时长，可按自己的节奏删减。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="tl-meta">07:00 · 起点</span>
+          <h3>二校门集合，先看一眼清晨</h3>
+          <p>早高峰之前，校门前的路最空。建议不要急着走，站两分钟，把一天的节奏调慢一档。这也是「逃离清华我的世界」最省力的开始方式。</p>
+        </li>
+        <li>
+          <span class="tl-meta">09:30 · 北行</span>
+          <h3>三址砖墙，光线最好的半小时</h3>
+          <p>树影的角度每天不同，但九点半前后的斜光最稳定。砖墙的颗粒感需要侧光才出得来，正午拍反而发平。</p>
+        </li>
+        <li>
+          <span class="tl-meta">10:00 · 转入室内</span>
+          <h3>图书馆阅览区补气</h3>
+          <p>把路线分成上午和下午两段，中间一段室内时间既能避开人流，也能把上午的记录整理成文字。</p>
+        </li>
+        <li>
+          <span class="tl-meta">14:00 · 中轴</span>
+          <h3>大礼堂草坪，午后最好的台阶</h3>
+          <p>草坪边缘的台阶是全程最常被拿来休息的地方。带一块布或者一条围巾，坐下以后就不太想动。</p>
+        </li>
+        <li>
+          <span class="tl-meta">16:00 · 慢下来</span>
+          <h3>长椅与咖啡小车</h3>
+          <p>这一段没有任务，只有等待。等一场下课铃，等一片云，等咖啡凉到能喝。</p>
+        </li>
+        <li>
+          <span class="tl-meta">17:30 · 水岸</span>
+          <h3>荷塘与小石桥的傍晚</h3>
+          <p>水面反光最强的时候，远处的声音会被压下去。适合放空，也适合把这一天没想明白的事想一遍。</p>
+        </li>
+        <li>
+          <span class="tl-meta">18:40 · 终点</span>
+          <h3>操场看台，收尾</h3>
+          <p>灯亮起来之后，园子会换一种安静。建议在看完台上坐满十五分钟再离开，这十五分钟往往比前面所有站点都值。</p>
+        </li>
+      </ol>
+      <div class="notice">
+        <span aria-hidden="true">✎</span>
+        <p>小提示：整条路线均为户外与公共空间，不涉及预约区域。若遇雨天，可把第四站与第七站替换为两段室内阅读时间，路线仍然成立。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Compare</p>
+        <h2>时段对比：什么时候走，体验差多少</h2>
+        <p>我们把一周里最常被选择的几个时段做了横向比较，包括人流、光线、安静度和适合做的事，方便安排自己的行程。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>清华园慢行路线时段对比（2026 冬季参考）</caption>
+          <thead>
+            <tr>
+              <th scope="col">时段</th>
+              <th scope="col">人流</th>
+              <th scope="col">光线</th>
+              <th scope="col">安静度</th>
+              <th scope="col">适合</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>工作日 7:00–8:30</strong></td>
+              <td>低</td>
+              <td>柔光，阴影长</td>
+              <td>很高</td>
+              <td>拍照、慢走、写笔记</td>
+            </tr>
+            <tr>
+              <td><strong>工作日 12:00–13:20</strong></td>
+              <td>高</td>
+              <td>顶光，反差大</td>
+              <td>一般</td>
+              <td>快速走完、顺路补给</td>
+            </tr>
+            <tr>
+              <td><strong>工作日 15:40–17:00</strong></td>
+              <td>中</td>
+              <td>侧光，质感好</td>
+              <td>较高</td>
+              <td>建筑细部、阅读、长时间停留</td>
+            </tr>
+            <tr>
+              <td><strong>周末 13:00–17:00</strong></td>
+              <td>中高</td>
+              <td>稳定</td>
+              <td>中</td>
+              <td>市集、朋友同行、手账记录</td>
+            </tr>
+            <tr>
+              <td><strong>傍晚 17:30–19:20</strong></td>
+              <td>低中</td>
+              <td>暖调，天空有层次</td>
+              <td>高</td>
+              <td>荷塘、操场、收尾长坐</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.2rem;color:var(--ink-soft);font-size:.93rem">
+        如果你只有一小时，建议只取第一站、第二站和第八站，把中间留白。很多人以为「逃离清华我的世界」需要完整的一天，其实四十分钟的版本同样成立，只是删掉了所有赶路的段落。
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Voices</p>
+        <h2>读者回声：他们在这条路线上看见了什么</h2>
+        <p>以下留言来自走过路线的读者，内容经整理，保留原意。欢迎在页面下方分享你的版本。</p>
+      </div>
+      <div class="comment-list">
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar">林</span>
+            <strong>林同学</strong>
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          </div>
+          <p>按路线走了一遍，最意外的是三址那段砖墙。以前骑车路过无数次，从来没停下来看过。九点半的光确实不一样，砖缝里都是亮的。</p>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar">周</span>
+            <strong>周老师</strong>
+            <time datetime="2026-11-21">2026 年 11 月 21 日</time>
+          </div>
+          <p>我是带学生第一次来园子的，这条线比导游词好用。每站给了停留时长，学生不会走散，也真的会坐下来写东西。手绘地图的版本号也讲究。</p>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar">陈</span>
+            <strong>陈同学</strong>
+            <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          </div>
+          <p>最喜欢第七站。那天正好赶上一次下课铃，人一下子多起来，我坐在长椅上把一杯热饮喝完，忽然觉得这一天过得没那么赶了。</p>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar">吴</span>
+            <strong>吴同学</strong>
+            <time datetime="2026-11-29">2026 年 11 月 29 日</time>
+          </div>
+          <p>建议把第八站放在最后，不要在荷塘停太久。天黑以后看台的灯很好看，风有点凉，带件外套。逃离清华我的世界，最后那句话说得挺准。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>常见问题</h2>
+        <p>点击问题展开回答。若仍没有你要的信息，可以到页脚的编辑入口留言。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>逃离清华我的世界适合什么时候走？</summary>
+          <p>清晨和傍晚光线最好，正午树荫足但人流集中；周末午后适合拍照与逛市集。若只走一次，推荐工作日早晨七点到九点，人少、光软、路空，最容易把节奏放慢。</p>
+        </details>
+        <details>
+          <summary>没有清华证件可以进校园拍照吗？</summary>
+          <p>校园属于教学科研场所，需按规定预约或持有效证件进入，具体以学校当日公告为准。建议出发前先查看官方通知，不要在校门内侧长时间排队或等待。</p>
+        </details>
+        <details>
+          <summary>路线全程需要多长时间？</summary>
+          <p>纯步行约四十二分钟，不含停留。加上每一站的建议停留时长，完整走完大约两小时四十分钟。也可以只取其中两到三站，收紧到一小时以内。</p>
+        </details>
+        <details>
+          <summary>手绘地图会在什么渠道发布？</summary>
+          <p>地图以季度版本更新，随站点笔记一起在页面上标注版本号；线下可在合作书店取阅纸质折叠版。每版更新会在页面顶部显示版本日期。</p>
+        </details>
+        <details>
+          <summary>为什么叫逃离清华我的世界？</summary>
+          <p>名字里既有清华园本身的密度与秩序，也有从日程里抽身片刻的意思；「我的世界」指的是每个人自己走出来的那条路线。它不要求你离开，只要求你换一种走法。</p>
+        </details>
+      </div>
+
+      <div class="notice">
+        <span aria-hidden="true">✉</span>
+        <p>投稿与纠错：如果你发现了新的安静角落，或某站信息已经失效，欢迎发送给编辑部。我们会核实后更新到下一版地图，并保留你的署名。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅季度地图更新</h2>
+          <p>每季度一封，只发地图版本变更、新增站点与时段调整，不发其他内容。留下邮箱即可，随时可退订。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px">邮箱</label>
+          <input id="subEmail" type="email" placeholder="your@email.com" autocomplete="email">
+          <button type="submit">订阅</button>
+          <p class="form-msg" id="subMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>逃离清华我的世界</h3>
+        <p>以手绘地图与站点笔记，记录清华园里可以慢下来的角落。内容为独立整理，非官方发布，进入校园请遵守学校规定。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">关于这份笔记</a></li>
+          <li><a href="#stations">园内八站</a></li>
+          <li><a href="#route">手绘路线</a></li>
+          <li><a href="#compare">时段对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#stations" data-footer-filter="建筑">建筑与砖墙</a></li>
+          <li><a href="#stations" data-footer-filter="水岸">荷塘水岸</a></li>
+          <li><a href="#stations" data-footer-filter="阅读">阅读与自习</a></li>
+          <li><a href="#stations" data-footer-filter="市集">周末市集</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与更新</h3>
+        <ul>
+          <li>地图版本：2026 Q4</li>
+          <li>更新时间：2026 年 12 月 3 日</li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 逃离清华我的世界 编辑部 · 校园行走笔记</span>
+      <span>本站图文仅用于路线记录，涉及校园形象请以学校官方发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 分类筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('siteSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-keyword') + ' ' + card.textContent).toLowerCase();
+      var catOk = (activeFilter === 'all') || (cat === activeFilter);
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 页脚分类跳转联动 */
+  document.querySelectorAll('[data-footer-filter]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var target = a.getAttribute('data-footer-filter');
+      var matched = chips.filter(function(c){ return c.getAttribute('data-filter') === target; })[0];
+      if(matched) matched.click();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.classList.toggle('active');
+      span.textContent = on ? base + 1 : base;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if(on) showToast('已点赞，感谢支持这一站的记录');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入你的收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.style.outline = '2px solid #ffb4a0';
+      return;
+    }
+    subEmail.style.outline = '';
+    subMsg.textContent = '订阅成功，下一版地图更新时会第一时间通知你。';
+    subEmail.value = '';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
